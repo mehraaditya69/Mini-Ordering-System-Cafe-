@@ -29,6 +29,8 @@ It allows customers to view a cafe menu, select food and beverages, add multiple
 | Burger  | 60          |
 | Salad   | 70          |
 | Coffee  | 90          |
+| Pepsi   | 30          |
+| Tea     | 30          |
 
 ## How to Run
 
